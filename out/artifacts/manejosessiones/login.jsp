@@ -1,35 +1,33 @@
-<%--
-  Created by IntelliJ IDEA.
-  User: ADMIN-ITQ
-  Date: 11/11/2025
-  Time: 7:51
-  To change this template use File | Settings | File Templates.
---%>
-<%@page contentType="text/html" pageEncoding="UTF-8"%>
+<%@ page contentType="text/html;charset=UTF-8" language="java" %>
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <title>Formulario de login</title>
+    <title>Login - Sistema de Compras</title>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-<h1>Iniciar sesión</h1>
-<form action="/manejosessiones/login" method="post">
-    <div>
-        <label for="username">Username</label>
-        <div>
-            <input type="text" name="username" id="username">
-        </div>
+
+<div class="header">
+    <h1>Iniciar sesión</h1>
+</div>
+
+<div class="container">
+
+    <form action="login" method="post" class="login-form"><div class="login-row">
+        <label>Username</label>
+        <input type="text" name="username">
+
+        <label>Password</label>
+        <input type="password" name="password">
+
+        <button class="btn btn-primary" type="submit">Ingresar</button>
     </div>
-    <div>
-        <label for="password">Password</label>
-        <div>
-            <input type="password" name="password" id="password">
-        </div>
-    </div>
-    <div>
-        <input type="submit" value="Login">
-    </div>
-</form>
+    </form>
+
+    <p class="actions">
+        <a class="btn btn-secondary" href="index.html">Volver</a>
+    </p>
+</div>
+
 </body>
 </html>

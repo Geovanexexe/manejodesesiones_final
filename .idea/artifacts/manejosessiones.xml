@@ -6,6 +6,10 @@
         <element id="directory" name="classes">
           <element id="module-output" name="manejosessiones" />
         </element>
+        <element id="directory" name="lib">
+          <element id="library" level="project" name="Maven: org.postgresql:postgresql:42.7.8" />
+          <element id="library" level="project" name="Maven: org.checkerframework:checker-qual:3.49.5" />
+        </element>
       </element>
       <element id="javaee-facet-resources" facet="manejosessiones/web/Web" />
     </root>
